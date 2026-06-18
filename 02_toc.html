@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="ko"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>02 · 목차</title>
+<link href="https://cdn.jsdelivr.net/npm/pretendard@latest/dist/web/static/pretendard.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Pretendard',-apple-system,sans-serif;background:transparent;-webkit-font-smoothing:antialiased;}
+:root{
+  --red:#FF385C;--red-l:#FFF0F3;--red-m:#FFD6DE;
+  --bg:#fff;--bg2:#F6F7F9;--bg3:#EEEEF0;
+  --t1:#1a1a1a;--t2:#4a4f59;--t3:#999;--border:#E5E7EC;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#1C1C1E;--bg2:#2C2C2E;--bg3:#3A3A3C;
+  --t1:#F2F2F7;--t2:#AEAEB2;--t3:#636366;--border:#38383A;
+  --red-l:#2D0F18;--red-m:#4D1525;
+}}
+.card{background:var(--bg2);border-radius:14px;border:1px solid var(--border);padding:20px 20px 16px;}
+.hd{display:flex;align-items:center;gap:8px;margin-bottom:14px;}
+
+.hd-txt{font-size:14px;font-weight:700;color:var(--t1);}
+.list{display:flex;flex-direction:column;gap:5px;}
+/* ─ 각 아이템 ─ */
+.item{
+  display:flex;align-items:center;gap:10px;
+  background:var(--bg);border-radius:9px;
+  padding:11px 13px;text-decoration:none;color:var(--t1);
+  border:1px solid var(--border);
+  transition:background .2s,border-color .2s;
+}
+.item:hover{background:var(--red-l);border-color:var(--red-m);}
+.bdg{font-size:11px;font-weight:700;padding:3px 10px;border-radius:7px;min-width:64px;text-align:center;flex-shrink:0;}
+.b-news{background:#E8F4FD;color:#1768E3;}
+.b-weather{background:#FFF4E8;color:#D4600A;}
+.b-kw{background:var(--red-l);color:var(--red);}
+.b-tip{background:#F0FDF4;color:#166534;}
+@media(prefers-color-scheme:dark){
+  .b-news{background:#0D2A4A;color:#60A5FA;}
+  .b-weather{background:#3A200A;color:#FB923C;}
+  .b-kw{background:#2D0F18;color:#FF6B87;}
+  .b-tip{background:#0D2A1A;color:#4ADE80;}
+}
+.num{font-size:12px;font-weight:600;color:var(--t3);min-width:20px;}
+.txt{font-size:13px;font-weight:500;flex:1;}
+.arr{font-size:14px;color:var(--t3);}
+@keyframes dot-pulse{0%,100%{opacity:1}50%{opacity:0.15}}.hd-dot{width:8px;height:8px;border-radius:50%;background:var(--red);animation:dot-pulse 1.8s ease-in-out infinite;}@media(prefers-color-scheme:dark){.card{border-color:rgba(255,255,255,.1);}.item{border-color:rgba(255,255,255,.06);}}</style>
+</head><body>
+<div class="card">
+  <div class="hd"><span class="hd-dot"></span><span class="hd-txt">목차</span></div>
+  <!-- ★ DATA: 각 href를 노션 섹션 URL 또는 앵커로 교체 -->
+  <div class="list">
+    <a class="item" href=""><span class="bdg b-news">News</span><span class="num">01</span><span class="txt">놓치면 안 될 소식</span><span class="arr">›</span></a>
+    <a class="item" href=""><span class="bdg b-weather">Weather</span><span class="num">02</span><span class="txt">7일간 날씨 예보</span><span class="arr">›</span></a>
+    <a class="item" href=""><span class="bdg b-kw">Keyword</span><span class="num">03</span><span class="txt">인기 키워드</span><span class="arr">›</span></a>
+    <a class="item" href=""><span class="bdg b-kw">Keyword</span><span class="num">04</span><span class="txt">급상승 키워드</span><span class="arr">›</span></a>
+    <a class="item" href=""><span class="bdg b-kw">Keyword</span><span class="num">05</span><span class="txt">2025년 6월 키워드</span><span class="arr">›</span></a>
+    <a class="item" href=""><span class="bdg b-tip">Tip</span><span class="num">06</span><span class="txt">이렇게 활용해 보세요!</span><span class="arr">›</span></a>
+  </div>
+</div>
+</body></html>
